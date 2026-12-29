@@ -25,6 +25,6 @@ Information Technology undergraduate focused on **Java**, **Data Structures & Al
 
 ### Connect With Me
 
-* **LeetCode:** [leetcode.com](https://leetcode.com)
-* **LinkedIn:** [linkedin.com](https://linkedin.com)
-* **Portfolio:** [portfolio-brown-sigma-65.vercel.app](https://vercel.app)
+* **LeetCode:** [leetcode.com](https://leetcode.com/sathwikgampa)
+* **LinkedIn:** [linkedin.com](https://www.linkedin.com/in/sathwik-gampa)
+* **Portfolio:** [portfolio](https://portfolio-brown-sigma-65.vercel.app/)
