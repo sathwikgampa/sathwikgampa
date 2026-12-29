@@ -1,54 +1,30 @@
+# Hi, I'm Sathwik Gampa 👋
 
-# Hi, I'm Sathwik Gampa 
+### Aspiring Software Development Engineer | B.Tech IT (Class of 2028) | VNR VJIET
 
-### Aspiring Software Development Engineer | B.Tech IT | Class of 2028
-
-I enjoy building practical software, solving algorithmic problems,
-and understanding how reliable backend systems work.
-
--  Information Technology student at VNR VJIET, Hyderabad
--  Focused on Java, Data Structures & Algorithms, and backend engineering
--  Building full-stack applications and AI-assisted systems
--  Strengthening problem-solving and core computer science fundamentals
--  Preparing for software engineering internships and SDE roles
-
-### Tech Stack
-
-**Languages** - 
-Java · Python · JavaScript · SQL
-
-**Frontend** -
-React · HTML · CSS · TypeScript
-
-**Backend** -
-Node.js · REST APIs · Flask · FastAPI
-
-**Databases** -
-PostgreSQL · MySQL · SQLite · Firebase
-
-**Developer Tools** -
-Git · GitHub · Docker  · Postman
-
-**Cloud** -
-AWS — learning and building practical projects
-
-### Featured Projects
-
-- **E-Commerce Store** — Full-stack application
-- **Legal Metrology AI Inspection System** — AI-assisted compliance workflows
-- **Java DSA** — Algorithms, patterns, and problem-solving notes
-- **Systems Engineering Project** — Backend and computer science fundamentals
-
-### Coding Profiles
-
-- [GitHub](https://github.com/sathwikgampa)
-- [LeetCode](https://leetcode.com/)
-
-### Current Focus
-
-Java • DSA • Object-Oriented Programming • DBMS • Operating Systems
-• Computer Networks • Backend Engineering
+Information Technology undergraduate focused on **Java**, **Data Structures & Algorithms**, and **Backend & AI Systems Engineering**. Currently sharpening algorithmic problem-solving and building reliable software from scratch.
 
 ---
 
-*Building consistently. Learning deeply. Improving through code.*
+### Tech Stack
+
+* **Languages:** Java · Python · JavaScript · TypeScript · SQL
+* **Backend & Databases:** Spring Boot · Node.js · FastAPI · PostgreSQL · MySQL · Redis
+* **Frontend:** React · HTML5 · CSS3
+* **Tools & Cloud:** Git · GitHub · Docker · Postman · AWS (Basics)
+
+---
+
+### Current Focus
+
+* **DSA & Competitive Programming:** Mastering Recursion, Trees, Graphs, and Dynamic Programming in Java
+* **Core CS Fundamentals:** Operating Systems, DBMS, Computer Networks, and Object-Oriented Design (SOLID & LLD)
+* **Backend & AI Engineering:** Building reliable backend APIs, caching systems, and Retrieval-Augmented Generation (RAG) workflows
+
+---
+
+### Connect With Me
+
+* **LeetCode:** [leetcode.com](https://leetcode.com)
+* **LinkedIn:** [linkedin.com](https://linkedin.com)
+* **Portfolio:** [portfolio-brown-sigma-65.vercel.app](https://vercel.app)
